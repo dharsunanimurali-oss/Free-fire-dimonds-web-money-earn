@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>कैसा लगा मेरा मज़ाक?</title>
+  <meta name="description" content="Prank page that shows a middle finger with the text 'Kaisa Laga Mera Majak?'" />
+  <style>
+    :root {
+      --bg: #0b0b10;
+      --fg: #ffffff;
+      --muted: #a1a1aa;
+      --accent: #ff006a;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1000px 600px at 50% 30%, #111322, var(--bg));
+      color: var(--fg);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .wrap {
+      text-align: center;
+      max-width: 900px;
+      padding: 24px;
+      animation: fadeIn 700ms ease-out both;
+    }
+    h1 {
+      margin: 0 0 16px 0;
+      font-size: clamp(22px, 4vw, 40px);
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      text-shadow: 0 2px 16px rgba(0,0,0,0.35);
+    }
+    .sub {
+      margin-top: 4px;
+      font-size: clamp(12px, 2.2vw, 16px);
+      color: var(--muted);
+    }
+    .hand {
+      font-size: clamp(80px, 18vw, 240px);
+      line-height: 1;
+      filter: drop-shadow(0 10px 30px rgba(0,0,0,0.4));
+      user-select: none;
+      animation: pop 900ms cubic-bezier(.2,1.2,.2,1) 200ms both;
+    }
+    .tag {
+      margin-top: 18px;
+      font-size: clamp(12px, 2.2vw, 16px);
+      color: var(--muted);
+    }
+    .badge {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      margin-top: 16px;
+    }
+
+    @keyframes pop { 0% { transform: scale(.6) rotate(-6deg); opacity: 0; } 60% { transform: scale(1.1) rotate(2deg); } 100% { transform: scale(1) rotate(0deg); opacity: 1; } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <main class="wrap" aria-live="polite">
+    <h1>कैसा लगा मेरा मज़ाक?</h1>
+    <div class="sub">Kaisa Laga Mera Majak? 😜</div>
+
+    <div class="hand" role="img" aria-label="middle finger">🖕</div>
+
+    <div class="tag">(just for fun)</div>
+
+    <div class="badge">Made with ❤</div>
+  </main>
+</body>
+</html>
